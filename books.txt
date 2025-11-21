@@ -1,0 +1,3 @@
+HARD,B2,1984,George Orwell,2
+EBOOK,E1,Digital Fortress,Dan Brown,http://download.example/digital-fortress
+HARD,B1,The Odyssey,Homer,0
